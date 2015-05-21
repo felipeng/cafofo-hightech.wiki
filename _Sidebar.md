@@ -1,0 +1,1 @@
+![Cafofo Hightech](/web-app/logo.png)
