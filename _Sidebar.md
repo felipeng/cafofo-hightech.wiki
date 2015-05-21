@@ -1,1 +1,1 @@
-![Cafofo Hightech](/web-app/logo.png)
+![Cafofo Hightech](/felipeng/cafofo-hightech/wiki/web-app/logo.png)
